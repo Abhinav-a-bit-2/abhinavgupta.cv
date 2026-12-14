@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Abhinav Gupta — AI &amp; Data Science at IIT Patna</title>
-  <meta name="description" content="Abhinav Gupta's portfolio. Explore my work on AI retrieval, developer tools, web applications and cryptography at IIT Patna and DRDO.">
+  <meta name="description" content="Abhinav Gupta, AI and Data Science student at IIT Patna. Explore my work on RAG security, developer tools, full-stack applications and cryptography.">
   <link rel="canonical" href="https://abhinavgupta.cv/">
   <link rel="icon" href="favicon.svg">
   <link rel="stylesheet" href="style.css">
@@ -27,7 +27,7 @@
     <div>
       <p class="label"><i></i> AI &amp; Data Science · IIT Patna</p>
       <h1 id="name">Abhinav Gupta<span>.</span></h1>
-      <p class="intro">I build tools for developers and researchers, from local knowledge vaults to search systems for AI. I also study cryptography and build full-stack applications.</p>
+      <p class="intro">I build tools for developers and researchers, test AI systems for security flaws and study how language models use context.</p>
       <div class="actions">
         <a class="button" href="#projects">View projects <svg viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
         <a href="https://github.com/Abhinav-a-bit-2" aria-label="GitHub"><svg class="social" viewBox="0 0 24 24"><path d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.17c-3.25.7-3.93-1.38-3.93-1.38-.53-1.35-1.3-1.71-1.3-1.71-1.06-.73.08-.72.08-.72 1.18.08 1.8 1.21 1.8 1.21 1.04 1.8 2.74 1.28 3.41.98.1-.76.41-1.28.75-1.57-2.6-.3-5.33-1.3-5.33-5.79 0-1.28.46-2.33 1.21-3.15-.12-.29-.52-1.49.12-3.11 0 0 .99-.32 3.21 1.2a11.2 11.2 0 0 1 5.86 0c2.22-1.52 3.2-1.2 3.2-1.2.65 1.62.25 2.82.13 3.11a4.55 4.55 0 0 1 1.21 3.15c0 4.5-2.74 5.49-5.35 5.78.42.36.8 1.08.8 2.18v3.19c0 .31.21.67.81.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a>
@@ -42,35 +42,83 @@
     </figure>
   </section>
   <section id="projects">
-    <div class="heading"><h2>Selected projects</h2><a href="https://github.com/Abhinav-a-bit-2?tab=repositories">All repositories <svg><use href="#arrow"/></svg></a></div>
-    <div class="grid">
-      <article>
-        <a href="https://github.com/Abhinav-a-bit-2/Devos-vault"><img src="vault.svg" alt=""><h3>Devos Vault <svg><use href="#arrow"/></svg></h3></a>
-        <p>Keep papers, code, models and datasets in a local vault. Trace a claim to its source or jump from a paper to its implementation.</p>
-        <small>Python · SQLite · MCP</small><a class="more" href="https://pypi.org/project/devos-vault/">View on PyPI <svg><use href="#arrow"/></svg></a>
-      </article>
-      <article>
-        <a href="https://github.com/Abhinav-a-bit-2/ControlPlane-ai-MidPrompters"><img src="control.svg" alt=""><h3>ControlPlane <svg><use href="#arrow"/></svg></h3></a>
-        <p>A retrieval system that combines keyword and vector search, screens prompts for injection attempts and routes harder questions to larger models.</p>
-        <small>Hybrid search · RAG · Redis</small>
-      </article>
-      <article>
-        <a href="https://github.com/ParthSehgal/edu-dashboard-deploy"><img src="edu.svg" alt=""><h3>EduDash <svg><use href="#arrow"/></svg></h3></a>
-        <p>A shared workspace where faculty can import grades in bulk, students can submit assignments and teaching assistants can manage coursework.</p>
-        <small>Node.js · MongoDB · JWT</small><a class="more" href="https://edu-dashboard-deploy.vercel.app/">Live demo <svg><use href="#arrow"/></svg></a>
-      </article>
-    </div>
+    <div class="heading"><h2>Project timeline</h2><a href="https://github.com/Abhinav-a-bit-2?tab=repositories">All repositories <svg><use href="#arrow"/></svg></a></div>
+    <ol class="timeline">
+      <li class="featured">
+        <small><time datetime="2026-11">Nov</time> – <time datetime="2026-12">Dec 2026</time></small>
+        <article>
+          <h3><a href="https://github.com/Abhinav-a-bit-2/Devos-vault">Devos Vault <svg><use href="#arrow"/></svg></a></h3>
+          <p>I built Devos to keep a project’s context in one place. You can search your code, papers, models, datasets and notes locally, or give your AI agent read-only access through MCP.</p>
+          <p>Follow a paper to its implementation, check the evidence behind a decision or pin the exact versions you used to reproduce a result.</p>
+          <small>Python · SQLite · MCP</small>
+          <a class="more" href="https://pypi.org/project/devos-vault/">View on PyPI <svg><use href="#arrow"/></svg></a>
+        </article>
+        <img src="vault.svg" alt="">
+      </li>
+      <li class="featured">
+        <small><time datetime="2026-08">Aug 2026</time></small>
+        <article>
+          <h3><a href="https://github.com/Abhinav-a-bit-2/ControlPlane-ai-MidPrompters">ControlPlane <svg><use href="#arrow"/></svg></a></h3>
+          <p>I built a retrieval-augmented generation (RAG) application from scratch to study how to protect it from prompt injection. I engineered several layers of security checks and tested them against a custom set of malicious prompts.</p>
+          <p>The application combines keyword and vector search, reranks the results and routes low-confidence queries to a stronger model.</p>
+          <small>RAG security · ChromaDB · Redis</small>
+        </article>
+        <img src="control.svg" alt="">
+      </li>
+      <li>
+        <small><time datetime="2026-08">Aug 2026</time></small>
+        <article>
+          <h3><a href="https://github.com/Abhinav-a-bit-2/Codebase-Analyzer">Codebase Analyzer <svg><use href="#arrow"/></svg></a></h3>
+          <p>Ask questions about a Python repository locally. The search engine indexes whole functions and classes, then follows calls between them to find related code.</p>
+        </article>
+      </li>
+      <li>
+        <small><time datetime="2026-03">Mar</time> – <time datetime="2026-05">May 2026</time></small>
+        <article>
+          <h3><a href="https://github.com/Abhinav-a-bit-2/Timetable-Generator-Using-Genetic-Algorithm">Timetable Generator <svg><use href="#arrow"/></svg></a></h3>
+          <p>I used a genetic algorithm to schedule classes around instructor availability and course requirements, then built desktop and web interfaces for reviewing the results.</p>
+        </article>
+      </li>
+      <li>
+        <small><time datetime="2026-03">Mar</time> – <time datetime="2026-04">Apr 2026</time></small>
+        <article>
+          <h3><a href="https://github.com/Abhinav-a-bit-2/SCDO">Supply Chain Disruption Oracle <svg><use href="#arrow"/></svg></a></h3>
+          <p>I worked on a team building a logistics simulator. My routing code accounted for shipment size when finding alternate routes around disruptions.</p>
+        </article>
+      </li>
+      <li>
+        <small><time datetime="2026-03">Mar 2026</time></small>
+        <article>
+          <h3><a href="https://github.com/Abhinav-a-bit-2/Fraud-Detection">Fraud Detection API <svg><use href="#arrow"/></svg></a></h3>
+          <p>I built an API that runs fraud checks through a sequence of machine learning models, integrated Redis and wrote automated tests with pytest.</p>
+        </article>
+      </li>
+      <li class="featured">
+        <small><time datetime="2025">2025</time></small>
+        <article>
+          <h3><a href="https://github.com/ParthSehgal/edu-dashboard-deploy">EduDash <svg><use href="#arrow"/></svg></a></h3>
+          <p>My first full-stack project was an education management system. Students can enroll in courses, submit assignments, apply to be teaching assistants and join threaded discussions about placements.</p>
+          <p>Faculty can create courses, automate grading and import gradebooks from CSV or Excel. I built role-based access controls so students, faculty and assistants each see the records and tools they need.</p>
+          <p>In testing, the forum handled more than 10,000 nested comments with read times under 50 ms.</p>
+          <small>Node.js · MongoDB · JWT</small>
+          <a class="more" href="https://edu-dashboard-deploy.vercel.app/">Live demo <svg><use href="#arrow"/></svg></a>
+        </article>
+        <img src="edu.svg" alt="">
+      </li>
+    </ol>
   </section>
   <section id="experience" class="row">
     <h2>Experience</h2>
     <div><small>May – July 2026 · Odisha, India</small><h3>Summer Trainee at DRDO</h3>
-    <p>I studied how faults affect AES-128 encryption. I used C++ and OpenMP to speed up our analysis by 64× and evaluated ways to make encryption more resilient to faults.</p></div>
+    <p>At the Defence Research and Development Organisation, I studied how errors during AES-128 encryption can reveal information about a secret key. This type of research is called differential fault analysis.</p>
+    <p>I built a parallel analysis engine in C++ with OpenMP. Distributing the work across CPU cores cut the runtime of our key recovery experiment to under five minutes, a 64× speedup over the original implementation.</p>
+    <p>I then compared two designs for a dynamic substitution box, the part of AES that replaces one byte with another. I measured how much each design increased the number of possible keys left after fault analysis.</p></div>
   </section>
   <section id="about" class="row">
     <h2>About me</h2>
     <div><small>2024 – 2028 · IIT Patna</small><h3>B.Tech in Artificial Intelligence and Data Science</h3>
-    <p>My work on Devos Vault and ControlPlane explores two related questions. How can researchers trace a claim back to its source? How can an AI system find the right sources for a question?</p>
-    <p>Outside of programming, I help organize speaking events with HOOT at IIT Patna, including Youth Parliament and Verbal Voyage.</p>
+    <p>I test large language models and frameworks by building small prototypes and comparing how they handle the same task. When an answer is wrong, I like to work out whether the search missed a useful source or the model misread what it found.</p>
+    <p>My research often starts with a question from a project. When a model answers a question about code, does it help to show which functions call each other? I built Codebase Analyzer to explore that idea with local models.</p>
     <a class="more" href="https://www.coursera.org/account/accomplishments/professional-cert/VUQLV7XB3ROV">IBM Machine Learning Professional Certificate <svg><use href="#arrow"/></svg></a></div>
   </section>
   <section id="contact" class="row"><h2>Get in touch</h2><a href="mailto:abhinavgbls@gmail.com">abhinavgbls@gmail.com <svg><use href="#arrow"/></svg></a></section>
